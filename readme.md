@@ -17,17 +17,9 @@ satellite-anomaly/
 
 ---
 
-## 🚀 Deploy to Streamlit Cloud
-    🚀 Live Demo https://satellite-telementry-anomaly-detector.streamlit.app/
+##  🚀 Live Demo https://satellite-telementry-anomaly-detector.streamlit.app/
 
 
-2. **Go to [share.streamlit.io](https://share.streamlit.io)**
-
-3. Click **"New app"** → select your repo → set **Main file path**: `app.py`
-
-4. Click **Deploy** — your app will be live in ~2 minutes!
-
----
 
 ## 💻 Run Locally
 
