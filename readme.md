@@ -17,7 +17,8 @@ satellite-anomaly/
 
 ---
 
-## 🚀 Deploy to Streamlit Cloud (Recommended)
+## 🚀 Deploy to Streamlit Cloud
+    🚀 Live Demo https://satellite-telementry-anomaly-detector.streamlit.app/
 
 
 2. **Go to [share.streamlit.io](https://share.streamlit.io)**
