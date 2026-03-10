@@ -1,0 +1,17 @@
+{
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "cm": [
+    [
+      1880,
+      0
+    ],
+    [
+      0,
+      120
+    ]
+  ],
+  "n_anomalies_detected": 120,
+  "n_true_anomalies": 120
+}
