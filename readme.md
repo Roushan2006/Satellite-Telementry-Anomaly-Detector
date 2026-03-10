@@ -19,14 +19,6 @@ satellite-anomaly/
 
 ## 🚀 Deploy to Streamlit Cloud (Recommended)
 
-1. **Push to GitHub**
-   ```bash
-   git init
-   git add .
-   git commit -m "Satellite anomaly detector"
-   git remote add origin https://github.com/YOUR_USERNAME/satellite-anomaly.git
-   git push -u origin main
-   ```
 
 2. **Go to [share.streamlit.io](https://share.streamlit.io)**
 
